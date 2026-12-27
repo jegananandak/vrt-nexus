@@ -1,0 +1,1 @@
+import{u as s,$ as r,O as o,T as t}from"./flOMQN3H.js";import{A as n}from"./B_9jd9_g.js";import"./b0pj7C9V.js";const a=s("/_authorized")({component:function(){return r.jsxs(r.Fragment,{children:[r.jsx(n,{children:r.jsx(o,{})}),r.jsx(t,{})]})}});export{a as Route};

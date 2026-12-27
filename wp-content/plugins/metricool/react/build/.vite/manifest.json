@@ -1,0 +1,163 @@
+{
+  "_B-64i5tY.js": {
+    "file": "assets/B-64i5tY.js",
+    "name": "ListItem",
+    "imports": [
+      "src/main.tsx",
+      "_b0pj7C9V.js"
+    ]
+  },
+  "_B49JJ9LH.js": {
+    "file": "assets/B49JJ9LH.js",
+    "name": "AccountTile",
+    "imports": [
+      "src/main.tsx",
+      "_CK2r3qN9.js",
+      "_b0pj7C9V.js"
+    ]
+  },
+  "_B_9jd9_g.js": {
+    "file": "assets/B_9jd9_g.js",
+    "name": "AuthorizedLayout",
+    "imports": [
+      "src/main.tsx",
+      "_b0pj7C9V.js"
+    ]
+  },
+  "_BcKfXiOO.js": {
+    "file": "assets/BcKfXiOO.js",
+    "name": "OnboardingForm",
+    "imports": [
+      "src/main.tsx",
+      "_b0pj7C9V.js",
+      "_CK2r3qN9.js"
+    ]
+  },
+  "_CK2r3qN9.js": {
+    "file": "assets/CK2r3qN9.js",
+    "name": "UserSettingsSchema",
+    "imports": [
+      "src/main.tsx",
+      "_b0pj7C9V.js"
+    ]
+  },
+  "_D63smfw0.js": {
+    "file": "assets/D63smfw0.js",
+    "name": "useAuthenticationData",
+    "imports": [
+      "src/main.tsx",
+      "_CK2r3qN9.js",
+      "_b0pj7C9V.js"
+    ]
+  },
+  "_b0pj7C9V.js": {
+    "file": "assets/b0pj7C9V.js",
+    "name": "Link",
+    "imports": [
+      "src/main.tsx"
+    ]
+  },
+  "assets/fonts/Inter-Variable.woff2": {
+    "file": "assets/DiVDrmQJ.woff2",
+    "src": "assets/fonts/Inter-Variable.woff2"
+  },
+  "assets/fonts/Nunito-Variable.woff2": {
+    "file": "assets/BP9RvTzy.woff2",
+    "src": "assets/fonts/Nunito-Variable.woff2"
+  },
+  "node_modules/@tanstack/router-devtools-core/dist/BaseTanStackRouterDevtoolsPanel-SWyE65Is.js": {
+    "file": "assets/CTjn4QxG.js",
+    "name": "BaseTanStackRouterDevtoolsPanel-SWyE65Is",
+    "src": "node_modules/@tanstack/router-devtools-core/dist/BaseTanStackRouterDevtoolsPanel-SWyE65Is.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx"
+    ]
+  },
+  "src/main.tsx": {
+    "file": "assets/flOMQN3H.js",
+    "name": "main",
+    "src": "src/main.tsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "node_modules/@tanstack/router-devtools-core/dist/BaseTanStackRouterDevtoolsPanel-SWyE65Is.js",
+      "src/routes/_authorized/route.lazy.tsx",
+      "src/routes/index.lazy.tsx",
+      "src/routes/_authorized/settings/route.lazy.tsx",
+      "src/routes/_authorized/settings/connections.lazy.tsx",
+      "src/routes/_authorized/settings/account.lazy.tsx"
+    ],
+    "css": [
+      "assets/WLRPaZ5N.css"
+    ],
+    "assets": [
+      "assets/DiVDrmQJ.woff2",
+      "assets/BP9RvTzy.woff2"
+    ]
+  },
+  "src/routes/_authorized/route.lazy.tsx": {
+    "file": "assets/CjTdF-Sy.js",
+    "name": "route.lazy",
+    "src": "src/routes/_authorized/route.lazy.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_B_9jd9_g.js",
+      "_b0pj7C9V.js"
+    ]
+  },
+  "src/routes/_authorized/settings/account.lazy.tsx": {
+    "file": "assets/BN2HqQy3.js",
+    "name": "account.lazy",
+    "src": "src/routes/_authorized/settings/account.lazy.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_CK2r3qN9.js",
+      "_b0pj7C9V.js",
+      "_D63smfw0.js"
+    ]
+  },
+  "src/routes/_authorized/settings/connections.lazy.tsx": {
+    "file": "assets/5xsk5q_Y.js",
+    "name": "connections.lazy",
+    "src": "src/routes/_authorized/settings/connections.lazy.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_BcKfXiOO.js",
+      "_b0pj7C9V.js",
+      "_CK2r3qN9.js",
+      "_B49JJ9LH.js"
+    ]
+  },
+  "src/routes/_authorized/settings/route.lazy.tsx": {
+    "file": "assets/Ckmw-fd9.js",
+    "name": "route.lazy",
+    "src": "src/routes/_authorized/settings/route.lazy.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_b0pj7C9V.js",
+      "_BcKfXiOO.js",
+      "_CK2r3qN9.js",
+      "_B-64i5tY.js"
+    ]
+  },
+  "src/routes/index.lazy.tsx": {
+    "file": "assets/DObfMKWL.js",
+    "name": "index.lazy",
+    "src": "src/routes/index.lazy.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_b0pj7C9V.js",
+      "_CK2r3qN9.js",
+      "_B_9jd9_g.js",
+      "_BcKfXiOO.js",
+      "_D63smfw0.js",
+      "_B49JJ9LH.js",
+      "_B-64i5tY.js"
+    ]
+  }
+}
